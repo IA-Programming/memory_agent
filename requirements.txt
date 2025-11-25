@@ -1,0 +1,7 @@
+streamlit
+chromadb
+openai
+networkx
+pillow
+python-dotenv
+google-generativeai
